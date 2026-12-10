@@ -1,0 +1,14 @@
+# the game and everything made from it
+*.zip
+*.iso
+Harry Potter e il Prigioniero di Azkaban/
+Harry Potter and the Prisoner of Azkaban (US)/
+cd_images/
+game/
+dist/
+decomp/
+ghidra_project/
+scratch/
+wrapper/build/
+launcher/build/
+tools/__pycache__/
